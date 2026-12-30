@@ -1,12 +1,14 @@
 <!doctype html>
 <html lang="en">
+
 <head>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Leeward CC Student Life Design Work | Ferrllyn Anne Alipot</title>
 
-  <meta name="description" content="My Student Life graphic design work at Leeward Community College, including podcast branding, commencement materials, student government graphics, signage and print design.">
+  <meta name="description" content="My Student Life graphic design work at Leeward Community College, including podcast branding, commencement communications, reusable templates, student government graphics, signage, and print design.">
 
   <meta name="theme-color" content="#f7f8f5">
 
@@ -15,6 +17,7 @@
   <style>
 
     .studentlife-page .studentlife-gallery {
+      display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       align-items: start;
       gap: 20px;
@@ -22,6 +25,7 @@
 
     .studentlife-page .studentlife-gallery .evidence-card {
       min-width: 0;
+      overflow: hidden;
     }
 
     .studentlife-page .studentlife-gallery .evidence-image {
@@ -39,6 +43,11 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+
+    .studentlife-page .studentlife-gallery .evidence-image:hover img {
+      transform: scale(1.035);
     }
 
     .studentlife-page .case-hero-grid > *,
@@ -52,11 +61,27 @@
       object-fit: contain;
     }
 
+    .studentlife-page .evidence-caption {
+      overflow-wrap: anywhere;
+    }
+
     @media (max-width: 680px) {
 
       .studentlife-page .studentlife-gallery {
         grid-template-columns: minmax(0, 1fr);
         gap: 18px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .studentlife-page .studentlife-gallery .evidence-image img {
+        transition: none;
+      }
+
+      .studentlife-page .studentlife-gallery .evidence-image:hover img {
+        transform: none;
       }
 
     }
@@ -102,9 +127,7 @@
               type="button"
               aria-expanded="false"
               aria-controls="nav-links">
-
         Menu
-
       </button>
 
       <nav id="nav-links" aria-label="Main navigation">
@@ -142,9 +165,9 @@
         </h1>
 
         <p>
-          A collection of the work I created to help students
-          stay connected, find campus resources, and feel
-          more involved in their college community.
+          A collection of the work I created to help
+          students stay connected, find campus resources,
+          and feel more involved in their college community.
         </p>
 
       </div>
@@ -158,7 +181,7 @@
 
           <img
             src="images/Student-Life-01-Career-Connect-Podcast.jpg"
-            alt="Career Connect Podcast YouTube video featuring a speaker in a studio with the blue Career Connect logo displayed behind her."
+            alt="Career Connect Podcast video featuring a speaker in a studio with the blue Career Connect logo displayed behind her."
             width="1484"
             height="782"
             fetchpriority="high">
@@ -183,15 +206,20 @@
           </div>
 
           <div>
-            <dt>Timeframe</dt>
+            <dt>Student Life experience</dt>
             <dd>2021–2025</dd>
+          </div>
+
+          <div>
+            <dt>Additional template collection</dt>
+            <dd>October 2026</dd>
           </div>
 
           <div>
             <dt>Focus</dt>
             <dd>
-              Student engagement, branding, print
-              &amp; digital communications
+              Student engagement, branding,
+              print &amp; digital communications
             </dd>
           </div>
 
@@ -225,10 +253,19 @@
         <strong>In this case study</strong>
 
         <a href="#overview">Overview &amp; my role</a>
+
         <a href="#process">My design process</a>
+
         <a href="#podcasts">Podcast branding</a>
+
         <a href="#events">Commencement &amp; event materials</a>
+
+        <a href="#commencement-templates">
+          Commencement template collection
+        </a>
+
         <a href="#campus">Campus branding &amp; signage</a>
+
         <a href="#outcome">What I learned</a>
 
       </aside>
@@ -252,14 +289,14 @@
 
           <p>
             I worked on a variety of projects that supported
-            campus activities, student organizations, events,
-            and college communications.
+            campus activities, student organizations,
+            events, and college communications.
           </p>
 
           <p>
             Some projects were meant to promote an event,
-            while others helped students recognize a
-            program or find information they needed.
+            while others helped students recognize a program
+            or find information they needed.
           </p>
 
           <p>
@@ -336,9 +373,9 @@
               <h3>Develop the design</h3>
 
               <p>
-                I use typography, color, layout, and imagery
-                to make the message clear while giving each
-                project its own identity.
+                I use typography, color, layout, and
+                imagery to make the message clear while
+                giving each project its own identity.
               </p>
 
             </article>
@@ -348,9 +385,9 @@
               <h3>Prepare the materials</h3>
 
               <p>
-                I consider the intended format, readability,
-                and how the design will work across
-                print or digital media.
+                I consider the intended format,
+                readability, and how the design will
+                work across print or digital media.
               </p>
 
             </article>
@@ -373,8 +410,8 @@
           <p class="lead">
             Podcast branding was an opportunity to create
             visual identities that students could recognize
-            while communicating the purpose and personality
-            of each show.
+            while communicating the purpose and
+            personality of each show.
           </p>
 
           <p class="evidence-hint">
@@ -547,9 +584,373 @@
 
           <p class="visual-note">
             These are historical event materials.
-            Dates, links and event details shown in
-            the artwork are not current instructions.
+            Dates, links, and event details shown in the
+            artwork are not current instructions.
           </p>
+
+        </section>
+
+        <!-- COMMENCEMENT TEMPLATE COLLECTION -->
+
+        <section id="commencement-templates"
+                 class="case-section project-evidence">
+
+          <p class="eyebrow">
+            INFORMATION DESIGN · REUSABLE TEMPLATES
+          </p>
+
+          <h2>
+            Commencement Communications &amp; Template Design
+          </h2>
+
+          <p class="lead">
+            I wanted to create a collection of commencement
+            templates that could be reused and updated
+            without having to redesign everything from
+            the beginning each year.
+          </p>
+
+          <p>
+            My October 2026 template collection includes
+            16 pages designed for different parts of the
+            graduation experience, from important deadlines
+            and ceremony information to congratulatory
+            messages and accessible seating materials.
+          </p>
+
+          <p>
+            My goal was to keep the designs consistent
+            while making them flexible enough for future
+            updates. Dates, locations, instructions,
+            images, and other details can be replaced
+            as needed.
+          </p>
+
+          <h3>Design considerations</h3>
+
+          <ul>
+
+            <li>
+              Consistent college branding across materials.
+            </li>
+
+            <li>
+              Clear organization of important information.
+            </li>
+
+            <li>
+              Reusable and editable template layouts.
+            </li>
+
+            <li>
+              Readable typography and visual hierarchy.
+            </li>
+
+            <li>
+              Designs for both print and digital distribution.
+            </li>
+
+            <li>
+              Communication that considers accessibility.
+            </li>
+
+          </ul>
+
+          <p class="evidence-hint">
+            Select any image to view the original
+            template at full size.
+          </p>
+
+          <div class="evidence-gallery studentlife-gallery">
+
+            <!-- TEMPLATE 01 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-01-Graduation-Information.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-01-Graduation-Information.jpg"
+                  alt="Reusable commencement flyer template with graduation application instructions, deadlines, ceremony details, and replaceable QR code."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Graduation information flyer</h3>
+
+                <p>
+                  A centralized layout for important
+                  graduation information, application
+                  deadlines, and ceremony details.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 02 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-02-Graduate-Reminder.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-02-Graduate-Reminder.jpg"
+                  alt="Blue and white commencement reminder template with a congratulatory message and replaceable ceremony information."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Graduate reminder</h3>
+
+                <p>
+                  A welcoming design that helps remind
+                  students about important ceremony
+                  details and instructions.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 03 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-03-Congratulations-Poster.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-03-Congratulations-Poster.jpg"
+                  alt="Congratulations Class of Year graduation poster template featuring graduation silhouettes, confetti, and college branding."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Congratulations poster</h3>
+
+                <p>
+                  A celebratory design that can be
+                  customized for each graduating class.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 04 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-04-Information-Checklist.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-04-Information-Checklist.jpg"
+                  alt="Commencement information checklist template with numbered graduation requirements, deadlines, and a replaceable QR code."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Commencement information checklist</h3>
+
+                <p>
+                  A numbered layout designed to break
+                  important graduation requirements
+                  into manageable steps.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 05 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-05-Ceremony-Quick-Tips.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-05-Ceremony-Quick-Tips.jpg"
+                  alt="Ceremony quick tips template with icons and organized information about graduation attire, seating, and ceremony preparation."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Ceremony quick tips</h3>
+
+                <p>
+                  An organized information sheet that
+                  helps graduates prepare for
+                  commencement.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 06 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-06-Ceremony-Details.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-06-Ceremony-Details.jpg"
+                  alt="Landscape commencement announcement template with replaceable date, time, and location fields."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Ceremony announcement</h3>
+
+                <p>
+                  A simplified announcement that highlights
+                  the most important event information:
+                  the date, time, and location.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 07 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-07-Deadline-Reminder.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-07-Deadline-Reminder.jpg"
+                  alt="Commencement deadline reminder template with calendar icons and replaceable graduation application and participation deadlines."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Graduation deadline reminder</h3>
+
+                <p>
+                  A focused design that brings attention
+                  to important application and
+                  participation deadlines.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+            <!-- TEMPLATE 08 -->
+
+            <figure class="evidence-card">
+
+              <a class="evidence-image"
+                 href="Commencement-08-Accessible-Seating-Tickets.jpg"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                <img
+                  src="Commencement-08-Accessible-Seating-Tickets.jpg"
+                  alt="Reusable accessible seating ticket templates with replaceable ceremony dates, instructions, and validity times."
+                  loading="lazy"
+                  decoding="async">
+
+              </a>
+
+              <figcaption class="evidence-caption">
+
+                <h3>Accessible seating ticket templates</h3>
+
+                <p>
+                  Reusable printed ticket layouts intended
+                  to support accessible seating arrangements
+                  during commencement.
+                </p>
+
+              </figcaption>
+
+            </figure>
+
+          </div>
+
+          <h3>Creating a more reusable design system</h3>
+
+          <p>
+            Rather than creating individual designs that
+            could only be used once, I wanted to develop
+            a collection of materials that could be
+            updated while maintaining a consistent
+            visual identity.
+          </p>
+
+          <p>
+            This project brings together my experience
+            in graphic design, information organization,
+            institutional branding, and communication.
+          </p>
+
+          <div class="case-limit">
+
+            <h3>Template documentation</h3>
+
+            <p>
+              These eight images are selected examples
+              from my 16-page commencement template
+              collection dated October 31, 2026.
+            </p>
+
+            <p>
+              They are reusable design templates, not
+              finalized event announcements or evidence
+              of official implementation in 2026.
+            </p>
+
+            <p>
+              Placeholder information, dates, instructions,
+              and artwork must be reviewed and approved
+              before official use.
+            </p>
+
+          </div>
 
         </section>
 
@@ -565,9 +966,9 @@
           <h2>Design that students could connect with</h2>
 
           <p class="lead">
-            My work also included designs that helped give
-            student organizations and campus activities a
-            recognizable identity.
+            My work also included designs that helped
+            give student organizations and campus
+            activities a recognizable identity.
           </p>
 
           <p>
@@ -691,22 +1092,29 @@
           <h2>What I learned from Student Life</h2>
 
           <p class="lead">
-            My time at Leeward helped me understand that
-            graphic design is more than making something
-            look good.
+            My time at Leeward helped me understand
+            that graphic design is more than making
+            something look good.
           </p>
 
           <p>
-            It is about knowing who you are designing for
-            and finding the best way to communicate
+            It is about knowing who you are designing
+            for and finding the best way to communicate
             with them.
           </p>
 
           <p>
             I gained experience working with different
             types of projects, understanding the needs
-            of a campus audience, and adapting my
-            designs for both print and digital formats.
+            of a campus audience, and adapting my designs
+            for both print and digital formats.
+          </p>
+
+          <p>
+            I also learned the importance of creating
+            designs that are consistent, organized,
+            and flexible enough to be maintained
+            or updated over time.
           </p>
 
           <p>
@@ -732,36 +1140,58 @@
             </li>
 
             <li>
-              Designing for events and institutional needs.
+              Institutional marketing and event communications.
+            </li>
+
+            <li>
+              Reusable template and design system development.
             </li>
 
             <li>
               Adapting creative work across different media.
             </li>
 
+            <li>
+              Designing with readability and accessibility in mind.
+            </li>
+
           </ul>
 
-          <!-- EVIDENCE -->
+          <!-- EVIDENCE AND CONTEXT -->
 
           <div class="case-limit">
 
             <h3>Evidence &amp; context</h3>
 
             <p>
-              The images in this case study come from my
-              May 2026 Alipot Artistry portfolio.
+              The images in this case study come from
+              my May 2026 Alipot Artistry portfolio
+              and my October 2026 commencement
+              template collection.
             </p>
 
             <p>
-              They document selected design work and
-              examples of its use. No numerical claims
-              about engagement, attendance, or campaign
-              performance are made.
+              They document selected design work,
+              examples of branding in use, and
+              reusable template designs.
+            </p>
+
+            <p>
+              The original event materials and the
+              later template collection are presented
+              separately to distinguish historical
+              work from reusable designs.
+            </p>
+
+            <p>
+              No numerical claims about engagement,
+              attendance, or campaign performance
+              are made.
             </p>
 
           </div>
 
-          <!-- ACKNOWLEDGMENT -->
+          <!-- PROJECT ACKNOWLEDGMENT -->
 
           <aside class="case-rights"
                  aria-label="Project acknowledgment">
@@ -769,24 +1199,39 @@
             <h3>Project acknowledgment</h3>
 
             <p>
-              These materials were developed as part
-              of my work at Leeward Community College.
+              The original Student Life materials were
+              developed as part of my work at
+              Leeward Community College.
             </p>
 
             <p>
               This case study highlights my design
-              contributions, not sole authorship of every
-              collaborative project or the production
-              of entire podcasts.
+              contributions, not sole authorship of
+              every collaborative project or the
+              production of entire podcasts.
+            </p>
+
+            <p>
+              The later commencement templates are
+              presented as design examples and are
+              not official event instructions.
             </p>
 
             <p>
               College names, logos, photographs,
-              and third-party materials remain with
-              their respective rights holders.
+              and third-party materials remain
+              with their respective rights holders.
             </p>
 
           </aside>
+
+          <p>
+
+            <a class="text-link" href="#main">
+              Back to top &uarr;
+            </a>
+
+          </p>
 
         </section>
 
@@ -870,8 +1315,7 @@
       </p>
 
       <p>
-        Portfolio design and coding were developed
-        with AI assistance.
+       
 
         No open-source license is granted
         for this portfolio.
@@ -884,4 +1328,5 @@
   <script src="script.js"></script>
 
 </body>
+
 </html>
