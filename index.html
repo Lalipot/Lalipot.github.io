@@ -6,287 +6,33 @@
   <title>Ferrllyn Anne Alipot | Creative Media &amp; Digital Communications | Hawaiʻi</title>
   <meta name="description" content="Ferrllyn Anne Alipot is a Hawaiʻi-based creative media and digital communications professional specializing in web development, marketing, digital accessibility, and multimedia storytelling. Explore published projects, case studies, and her résumé.">
   <meta name="theme-color" content="#f7f8f5">
-  <link rel="canonical" href="https://lalipot.github.io/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23132b2e'/%3E%3Ctext x='8' y='44' font-family='Arial,sans-serif' font-size='39' font-weight='700' fill='%23ffffff' letter-spacing='-4'%3Efa%3C/text%3E%3Ccircle cx='51' cy='44' r='4' fill='%23e77b57'/%3E%3C/svg%3E">
-
   <!-- Social sharing -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Ferrllyn Anne Alipot | Creative Media &amp; Digital Communications">
-  <meta property="og:description" content="Design with purpose. Build for people. Explore published websites, branding, marketing, and multimedia projects in Hawaiʻi.">
-  <meta property="og:url" content="https://lalipot.github.io/">
-  <meta property="og:image" content="https://lalipot.github.io/Alipot-Lyn_PortfolioPhoto.png">
-  <meta property="og:image:width" content="1122">
-  <meta property="og:image:height" content="1402">
-  <meta property="og:image:alt" content="Professional portrait of Ferrllyn Anne Alipot">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Ferrllyn Anne Alipot | Creative Media &amp; Digital Communications">
-  <meta name="twitter:description" content="Published creative media, marketing, web development, and educational storytelling projects in Hawaiʻi.">
-  <meta name="twitter:image" content="https://lalipot.github.io/Alipot-Lyn_PortfolioPhoto.png">
-  <meta name="twitter:image:alt" content="Professional portrait of Ferrllyn Anne Alipot">
-
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Ferrllyn Anne Alipot",
-    "url": "https://lalipot.github.io/",
-    "image": "https://lalipot.github.io/Alipot-Lyn_PortfolioPhoto.png",
-    "description": "Hawaiʻi-based creative media and digital communications professional.",
-    "sameAs": ["https://www.linkedin.com/in/lynali"],
-    "knowsAbout": ["Web development", "Digital accessibility", "Marketing communications", "Graphic design", "Multimedia production", "Educational media"]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ferrllyn Anne Alipot",
+  "url": "https://lalipot.github.io/",
+  "image": "https://lalipot.github.io/assets/portfolio/Alipot-Lyn-social.jpg",
+  "description": "Hawaiʻi-based creative media and digital communications professional.",
+  "sameAs": [
+    "https://www.linkedin.com/in/lynali"
+  ],
+  "knowsAbout": [
+    "Web development",
+    "Digital accessibility",
+    "Marketing communications",
+    "Graphic design",
+    "Multimedia production",
+    "Educational media"
+  ]
+}
+</script>
 
   <!-- Homepage-only refinements. Existing case studies continue to use style.css. -->
-  <style>
-    .home-page {
-      --ink: #132b2e;
-      --muted: #506367;
-      --paper: #f7f8f5;
-      --teal: #0d5558;
-      --line: #dbe2dd;
-      --green: #bfe9cb;
-      --accent: #e77b57;
-    }
-    .home-page .container { width: min(1200px, calc(100% - 88px)); }
-    .home-page a:focus-visible,
-    .home-page button:focus-visible { outline: 3px solid #ba4e2b; outline-offset: 4px; }
-    .home-page .skip { z-index: 100; }
-    .home-page .nav { gap: 22px; }
-    .home-page .nav a { min-height: 44px; display: inline-flex; align-items: center; }
-    .home-page .nav nav { gap: clamp(16px, 2.1vw, 30px); }
-    .home-page .brand-name { white-space: nowrap; }
-    .home-page .hero {
-      grid-template-columns: minmax(0, 1.35fr) minmax(0, .75fr);
-      gap: clamp(32px, 5vw, 76px);
-      padding: clamp(40px, 5.8vw, 82px) 0 44px;
-    }
-    .home-page .hero-copy { padding: 0; min-width: 0; }
-    .home-page .hero h1 {
-      font-size: clamp(44px, 5.45vw, 76px);
-      text-wrap: balance;
-      line-height: 1.04;
-      margin-bottom: 22px;
-    }
-    .home-page .hero-role {
-      font-size: clamp(17px, 1.6vw, 20px);
-      color: var(--teal);
-      font-weight: 720;
-      margin: 0 0 12px;
-      line-height: 1.4;
-    }
-    .home-page .hero-intro {
-      font-size: 18px;
-      line-height: 1.65;
-      max-width: 620px;
-      margin-bottom: 24px;
-    }
-    .home-page .hero-actions { gap: 12px; }
-    .home-page .button { min-height: 48px; gap: 7px; }
-    .home-page .resume-button { color: var(--ink); background: transparent; border-color: var(--ink); }
-    .home-page .resume-button:hover { background: var(--ink); color: white; }
-    .home-page .disciplines { margin-top: 23px; line-height: 1.45; }
-    .home-page .hero-art.hero-portrait { width: min(100%, 350px); }
-    .home-page .hero-actions .text-link { padding: 11px 6px; }
-    .home-page .experience-strip {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0;
-      padding: 0;
-    }
-    .home-page .experience-strip > div {
-      padding: 18px 22px;
-      min-width: 0;
-      text-align: center;
-      border-right: 1px solid var(--line);
-    }
-    .home-page .experience-strip > div:last-child { border: 0; }
-    .home-page .experience-strip strong { display: block; color: var(--ink); font-size: 17px; line-height: 1.35; }
-    .home-page .experience-strip span { display: block; font-size: 13px; line-height: 1.45; margin-top: 4px; }
-    .home-page .section { padding: clamp(48px, 6.3vw, 86px) 0; }
-    .home-page .section-heading { grid-template-columns: minmax(0,1.1fr) minmax(0,.8fr); margin-bottom: 28px; }
-    .home-page .section-heading > * { min-width: 0; }
-    .home-page .section-heading p:last-child { max-width: 460px; }
-    .home-page .feature,
-    .home-page .project-grid,
-    .home-page .about { min-width: 0; }
-    .home-page .feature { grid-template-columns: minmax(0,1.23fr) minmax(0,1fr); }
-    .home-page .feature > *, .home-page .project-grid > * { min-width: 0; }
-    .home-page .project { display: flex; flex-direction: column; }
-    .home-page .featured-project, .home-page .archive-project { display: grid; }
-    .home-page .project-media {
-      position: relative;
-      display: grid;
-      place-items: center;
-      min-width: 0;
-      padding: 18px;
-      overflow: hidden;
-      background: #e8eeeb;
-      border-bottom: 1px solid var(--line);
-    }
-    .home-page .featured-project .project-media { border: 0; border-right: 1px solid var(--line); padding: 24px; }
-    .home-page .project-media img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 100%;
-      object-fit: contain;
-      border: 1px solid #c9d5d0;
-      border-radius: 4px;
-      background: #fff;
-      box-shadow: 0 8px 20px #132b2e12;
-      transition: transform .2s ease;
-    }
-    .home-page .project-media:hover img { transform: scale(1.015); }
-    .home-page .project-media:focus-visible { outline-offset: -4px; }
-    .home-page .small-project .project-media,
-    .home-page .small-project .project-visual { aspect-ratio: 16 / 10; min-height: 0; }
-    .home-page .small-project .project-media { grid-template-rows: minmax(0, 1fr); }
-    .home-page .project-grid { gap: 24px; margin-top: 24px; }
-    .home-page .project-copy, .home-page .small-copy {
-      padding: clamp(23px, 3vw, 35px);
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-    .home-page .small-copy { flex: 1; }
-    .home-page .project h3 { font-size: clamp(27px, 2.7vw, 37px); line-height: 1.13; letter-spacing: -.045em; }
-    .home-page .small-copy h3 { font-size: clamp(25px, 2.45vw, 32px); }
-    .home-page .project-type { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 9px; }
-    .home-page .project-meta { margin: -3px 0 13px; color: var(--muted); font-size: 13px; font-weight: 650; line-height: 1.5; }
-    .home-page .project-copy > p:not(.project-type):not(.project-meta),
-    .home-page .small-copy > p:not(.project-type):not(.project-meta) {
-      margin-bottom: 16px;
-      color: var(--muted);
-      font-size: 16px;
-    }
-    .home-page .deliverable {
-      border-left: 3px solid #448b75;
-      background: #eef4ef;
-      padding: 11px 14px;
-      margin: 0 0 17px;
-      width: 100%;
-      color: var(--ink);
-      font-size: 14px;
-      line-height: 1.5;
-    }
-    .home-page .deliverable strong { display: block; margin-bottom: 2px; }
-    .home-page .project-evidence {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px 18px;
-      margin: 0 0 7px;
-    }
-    .home-page .project-evidence a {
-      color: var(--teal);
-      font-size: 14px;
-      font-weight: 650;
-      text-decoration: underline;
-      text-underline-offset: 4px;
-      padding: 6px 0;
-    }
-    .home-page .case-card-foot { width: 100%; margin-top: auto; padding-top: 15px; flex-wrap: wrap; }
-    .home-page .case-card-foot a { padding: 6px 0; color: var(--teal); }
-    .home-page .case-card-foot > span { white-space: normal; }
-    .home-page .research-cover, .home-page .internet-cover { text-decoration: none; }
-    .home-page .research-cover:hover, .home-page .internet-cover:hover { text-decoration: none; }
-    .home-page .research-cover { display: flex; }
-    .home-page .small-project .research-cover, .home-page .small-project .internet-cover { min-height: 255px; }
-    .home-page .research-cover .research-art { gap: 12px; }
-    .home-page .research-cover .research-title { font-size: clamp(38px, 4.2vw, 63px); }
-    .home-page .research-cover .research-circles { flex: 0 1 98px; min-width: 80px; }
-    .home-page .research-cover .research-circles span { height: 45px; border-radius: 999px; padding: 4px 8px; }
-    .home-page .concept-label { font-size: 12px; color: inherit; font-weight: 650; }
-    .home-page .visual-note { line-height: 1.6; margin-top: 17px; }
-    .home-page .experience { border-top: 1px solid var(--line); }
-    .home-page .career-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
-    .home-page .career-card { border: 1px solid var(--line); border-radius: 5px; background: white; padding: 24px; }
-    .home-page .career-date { font-weight: 750; font-size: 12px; letter-spacing: .08em; color: var(--teal); text-transform: uppercase; margin: 0 0 10px; }
-    .home-page .career-card h3 { font-size: 21px; line-height: 1.3; letter-spacing: -.025em; margin: 0 0 8px; }
-    .home-page .career-card .career-role { font-size: 15px; font-weight: 680; color: var(--ink); margin: 0 0 9px; }
-    .home-page .career-card p:last-child { font-size: 15px; line-height: 1.6; color: var(--muted); margin: 0; }
-    .home-page .archive { border-top: 1px solid var(--line); }
-    .home-page .archive-project .project-media { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; padding: 18px; align-items: center; }
-    .home-page .archive-project .project-media figure { margin: 0; min-width: 0; }
-    .home-page .archive-project .project-media img { height: auto; }
-    .home-page .archive-project .project-media figcaption { font-size: 12px; font-weight: 650; color: var(--ink); text-align: center; padding-top: 10px; }
-    .home-page .section-navigation { display: flex; justify-content: flex-end; margin-top: 22px; }
-    .home-page .back-to-top { display: inline-flex; align-items: center; min-height: 44px; gap: 7px; font-size: 14px; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
-    .home-page .approach .back-to-top { color: #ecf4ec; }
-    .home-page .about { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); }
-    .home-page .about .about-content { min-width: 0; }
-    .home-page .contact-inner { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); }
-    .home-page .contact-intro { color: #315457; max-width: 590px; margin: 18px 0 0; }
-    .home-page .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; align-content: center; align-items: center; }
-    .home-page .contact-actions .text-link { padding: 10px 0; }
-    .home-page .footer-rights { font-size: 13px; }
-    .home-page .footer-rights p { max-width: 960px; }
-
-    @media (max-width: 960px) {
-      .home-page .container { width: calc(100% - 50px); }
-      .home-page .nav { position: relative; flex-wrap: wrap; gap: 0; min-height: 72px; }
-      .home-page .nav .menu-toggle { display: block; min-height: 44px; padding: 8px 16px; background: transparent; border: 1px solid var(--ink); color: var(--ink); border-radius: 4px; font-weight: 650; }
-      .home-page .nav nav { display: none; width: 100%; padding: 10px 0 16px; flex-wrap: wrap; gap: 12px 20px; }
-      .home-page .nav nav.open { display: flex; }
-      .home-page .hero { grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: 28px; }
-      .home-page .hero h1 { font-size: clamp(43px, 6vw, 63px); }
-      .home-page .hero-art.hero-portrait { width: min(100%, 300px); }
-      .home-page .career-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-    }
-    @media (max-width: 680px) {
-      .home-page .container { width: calc(100% - 34px); }
-      .home-page .hero { grid-template-columns: minmax(0,1fr); padding: 32px 0 28px; gap: 27px; }
-      .home-page .hero h1 { font-size: clamp(40px, 10.7vw, 59px); }
-      .home-page .hero-intro { font-size: 17px; }
-      .home-page .hero-art.hero-portrait { width: min(100%, 250px); }
-      .home-page .experience-strip { grid-template-columns: 1fr; }
-      .home-page .experience-strip > div { border-right: 0; border-bottom: 1px solid var(--line); padding: 12px; }
-      .home-page .section-heading,
-      .home-page .feature,
-      .home-page .project-grid,
-      .home-page .career-grid,
-      .home-page .about,
-      .home-page .contact-inner { grid-template-columns: minmax(0,1fr); }
-      .home-page .section-heading { gap: 14px; margin-bottom: 22px; }
-      .home-page .featured-project .project-media { padding: 15px; border-right: 0; border-bottom: 1px solid var(--line); }
-      .home-page .project-media { padding: 12px; }
-      .home-page .project-grid { gap: 19px; }
-      .home-page .project-copy, .home-page .small-copy { padding: 23px; }
-      .home-page .career-card { padding: 21px; }
-      .home-page .contact-actions { width: 100%; }
-      .home-page .research-cover .research-title { font-size: 44px; }
-      .home-page .archive-project .project-media { gap: 10px; padding: 12px; }
-      .home-page .case-card-foot { align-items: center; }
-    }
-    @media (max-width: 420px) {
-      .home-page .container { width: calc(100% - 28px); }
-      .home-page .hero-actions .button { width: 100%; }
-      .home-page .hero-actions .text-link { padding-left: 0; }
-      .home-page .hero h1 { font-size: clamp(37px, 10.5vw, 46px); }
-      .home-page .hero-role { font-size: 17px; }
-      .home-page .research-cover .research-title { font-size: 33px; }
-      .home-page .research-cover .research-circles span { height: 40px; font-size: 11px; padding: 3px 4px; }
-      .home-page .research-cover .research-circles { flex-basis: 78px; min-width: 78px; }
-      .home-page .retro-window { width: 84%; }
-      .home-page .contact-actions .button { width: 100%; }
-      .home-page .archive-project .project-media { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .home-page *, .home-page *::before, .home-page *::after { transition: none !important; animation: none !important; }
-      .home-page .project-media:hover img { transform: none; }
-    }
-  </style>
-  <noscript>
-    <style>
-      @media (max-width: 960px) {
-        .home-page .nav nav { display: flex; }
-        .home-page .nav .menu-toggle { display: none; }
-      }
-    </style>
-  </noscript>
-</head>
+  <link rel="canonical" href="https://lalipot.github.io/"><link rel="icon" type="image/svg+xml" href="favicon.svg"><meta property="og:type" content="website"><meta property="og:title" content="Ferrllyn Anne Alipot | Creative Media &amp; Digital Communications | Hawaiʻi"><meta property="og:description" content="Ferrllyn Anne Alipot is a Hawaiʻi-based creative media and digital communications professional specializing in web development, marketing, digital accessibility, and multimedia storytelling. Explore published projects, case studies, and her résumé."><meta property="og:url" content="https://lalipot.github.io/"><meta property="og:image" content="https://lalipot.github.io/assets/portfolio/Alipot-Lyn-social.jpg"><meta property="og:image:alt" content="Professional portrait of Ferrllyn Anne Alipot."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ferrllyn Anne Alipot | Creative Media &amp; Digital Communications | Hawaiʻi"><meta name="twitter:description" content="Ferrllyn Anne Alipot is a Hawaiʻi-based creative media and digital communications professional specializing in web development, marketing, digital accessibility, and multimedia storytelling. Explore published projects, case studies, and her résumé."><meta name="twitter:image" content="https://lalipot.github.io/assets/portfolio/Alipot-Lyn-social.jpg"><meta name="twitter:image:alt" content="Professional portrait of Ferrllyn Anne Alipot."><meta property="og:image:width" content="800"><meta property="og:image:height" content="1000"></head>
 <body class="home-page" id="top">
   <a class="skip" href="#main">Skip to content</a>
 
@@ -298,13 +44,13 @@
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
       <nav id="nav-links" aria-label="Main navigation">
-        <a href="#work">Case studies</a>
-        <a href="#experience">Experience</a>
-        <a href="#archive">Archive</a>
-        <a href="#approach">Approach</a>
-        <a href="#about">About</a>
-        <a class="nav-contact" href="#connect">Connect</a>
-      </nav>
+<a href="#work">Case studies</a>
+<a href="#experience">Experience</a>
+<a href="#archive">Archive</a>
+<a href="#approach">Approach</a>
+<a href="#about">About</a>
+<a href="#connect" class="nav-contact">Connect</a>
+</nav>
     </div>
   </header>
 
@@ -328,7 +74,7 @@
         </div>
       </div>
       <div class="hero-art hero-portrait">
-        <img src="Alipot-Lyn_PortfolioPhoto.png" alt="Professional portrait of Ferrllyn Anne Alipot" class="hero-photo" width="1122" height="1402" fetchpriority="high" decoding="async">
+        <img src="assets/portfolio/Alipot-Lyn_PortfolioPhoto.webp" alt="Professional portrait of Ferrllyn Anne Alipot" class="hero-photo" width="840" height="1050" fetchpriority="high" decoding="async" loading="eager">
       </div>
     </section>
 
@@ -347,7 +93,7 @@
 
       <article class="feature project featured-project">
         <a class="project-media" href="case-stadium.html" aria-label="Explore the Aloha Stadium website redesign case study">
-          <img src="Aloha-Stadium-01-Homepage.jpg" alt="Published Aloha Stadium homepage showing the Building Hawaiʻi’s Future Together banner and visitor navigation." width="1348" height="926" loading="lazy" decoding="async">
+          <img src="assets/portfolio/Aloha-Stadium-01-Homepage.webp" alt="Published Aloha Stadium homepage showing the Building Hawaiʻi’s Future Together banner and visitor navigation." width="1348" height="926" loading="lazy" decoding="async">
         </a>
         <div class="project-copy">
           <p class="project-type">Web development · Public-sector digital communications</p>
@@ -364,7 +110,7 @@
       <div class="project-grid">
         <article class="project small-project">
           <a class="project-media" href="case-leeward.html" aria-label="Explore the Leeward Advantage marketing campaign case study">
-            <img src="images/Leeward-Advantage-01-Campaign-Homepage.jpg" alt="Published Leeward Advantage campaign homepage with its colorful logo and Thrive where you belong message." width="1341" height="921" loading="lazy" decoding="async">
+            <img src="assets/portfolio/Leeward-Advantage-01-Campaign-Homepage.webp" alt="Published Leeward Advantage campaign homepage with its colorful logo and Thrive where you belong message." width="1341" height="921" loading="lazy" decoding="async">
           </a>
           <div class="small-copy">
             <p class="project-type">Brand identity · Marketing strategy</p>
@@ -383,7 +129,7 @@
 
         <article class="project small-project">
           <a class="project-media" href="case-aloha.html" aria-label="Explore the AL-OHA Learning Hub case study">
-            <img src="AL-OHA-01-Learning-Hub.jpg" alt="Published AL-OHA Learning Hub with the blue construction mascot, educational activities, and the Building the Future with AL OHA banner." width="1348" height="926" loading="lazy" decoding="async">
+            <img src="assets/portfolio/AL-OHA-01-Learning-Hub.webp" alt="Published AL-OHA Learning Hub with the blue construction mascot, educational activities, and the Building the Future with AL OHA banner." width="1348" height="926" loading="lazy" decoding="async">
           </a>
           <div class="small-copy">
             <p class="project-type">Educational media · Digital storytelling</p>
@@ -392,14 +138,14 @@
             <p>Develop educational scripts, storyboards, short-form video content, and web experiences that introduce Hawaiʻi's keiki to construction, engineering, and STEAM careers.</p>
             <div class="deliverable"><strong>Selected deliverables</strong> Published learning hub, interactive measurement activities and educational media development.</div>
             <ul class="tags" aria-label="Project skills"><li>Content development</li><li>Video production</li><li>Storyboarding</li><li>Web design</li></ul>
-            <div class="project-evidence"><a href="https://alohastadium.hawaii.gov/in-the-news/meet-al-oha/al-oha-learning-hub/" target="_blank" rel="noopener noreferrer">Explore the Learning Hub <span aria-hidden="true">↗</span></a></div>
+            <div class="project-evidence"><a href="https://alohastadium.hawaii.gov/in-the-news/meet-al-oha/al-oha-learning-hub/" target="_blank" rel="noopener noreferrer">Explore the Learning Hub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://www.youtube.com/watch?v=y9aidcNf_dQ" target="_blank" rel="noopener noreferrer">Published Episode 1 <span aria-hidden="true">↗</span></a></div>
             <div class="case-card-foot"><a class="text-link" href="case-aloha.html" aria-label="Read case study: AL-OHA Learning Hub">Read case study <span aria-hidden="true">→</span></a><span>Published · Ongoing</span></div>
           </div>
         </article>
 
         <article class="project small-project">
           <a class="project-media" href="case-studentlife.html" aria-label="Explore the Leeward Community College Student Life design case study">
-            <img src="images/Student-Life-01-Career-Connect-Podcast.jpg" alt="Career Connect Podcast studio displaying the blue identity created for the show." width="1484" height="782" loading="lazy" decoding="async">
+            <img src="assets/portfolio/Student-Life-01-Career-Connect-Podcast.webp" alt="Career Connect Podcast studio displaying the blue identity created for the show." width="1484" height="782" loading="lazy" decoding="async">
           </a>
           <div class="small-copy">
             <p class="project-type">Graphic design · Branding · Student engagement</p>
@@ -414,7 +160,7 @@
 
         <article class="project small-project">
           <a class="project-media" href="case-accessibility.html" aria-label="Explore the digital accessibility case study">
-            <img src="Aloha-Stadium-03-Contact-Page.jpg" alt="Published Aloha Stadium contact page, an example of the public website context where accessibility and content improvements were made." width="1348" height="926" loading="lazy" decoding="async">
+            <img src="assets/portfolio/Aloha-Stadium-03-Contact-Page.webp" alt="Published Aloha Stadium contact page, an example of the public website context where accessibility and content improvements were made." width="1348" height="926" loading="lazy" decoding="async">
           </a>
           <div class="small-copy">
             <p class="project-type">Accessibility · Inclusive web design</p>
@@ -445,11 +191,11 @@
         </article>
 
         <article class="project small-project">
-          <a class="project-visual internet-cover" href="case-internet.html" aria-label="Explore the From AOL to Social Media case study">
+          <!-- AOL_COVER_START --><a class="project-visual internet-cover" href="case-internet.html" aria-label="Explore the From AOL to Social Media case study">
             <div class="cover-label" aria-hidden="true"><span>INTERACTIVE DIGITAL HISTORY</span><span>1990s → TODAY</span></div>
             <div class="retro-window" aria-hidden="true"><div class="retro-bar"><span>Internet history</span><span>– □ ×</span></div><div class="retro-inner"><div class="retro-globe">◎</div><strong>Connections<br>through time.</strong><span>CONNECTING… ▰▰▰▰▱</span></div></div>
             <div class="cover-bottom" aria-hidden="true">Conceptual project illustration</div>
-          </a>
+          </a><!-- AOL_COVER_END -->
           <div class="small-copy">
             <p class="project-type">Digital storytelling · Front-end development</p>
             <h3>From AOL to Social Media</h3>
@@ -463,7 +209,7 @@
         </article>
       </div>
 
-      <p class="visual-note">Project screenshots document published work and collaborative contributions. The research and internet-history covers are conceptual portfolio illustrations created with AI assistance. Each case study provides additional context, evidence, and project acknowledgments.</p>
+      <p class="visual-note">Project screenshots document published work and collaborative contributions. Research and internet-history covers are clearly labeled conceptual illustrations. The full case studies include source links, published outputs, and project acknowledgments.</p>
       <div class="section-navigation"><a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
     </section>
 
@@ -545,8 +291,8 @@
       </div>
       <article class="feature project archive-project">
         <a class="project-media" href="case-pancake.html" aria-label="Explore the two Original Pancake House student website designs">
-          <figure><img src="images/Pancake-House-01-Version-1.png" alt="Original student website version with green navigation and a Welcome heading." width="3020" height="1736" loading="lazy" decoding="async"><figcaption>Version 1 · Initial design</figcaption></figure>
-          <figure><img src="images/Pancake-House-02-Version-2.png" alt="Revised student website version with warm neutral colors and an Aloha greeting." width="3024" height="1666" loading="lazy" decoding="async"><figcaption>Version 2 · Revised design</figcaption></figure>
+          <figure><img src="assets/portfolio/Pancake-House-01-Version-1.webp" alt="Original student website version with green navigation and a Welcome heading." width="1600" height="920" loading="lazy" decoding="async"><figcaption>Version 1 · Initial design</figcaption></figure>
+          <figure><img src="assets/portfolio/Pancake-House-02-Version-2.webp" alt="Revised student website version with warm neutral colors and an Aloha greeting." width="1600" height="881" loading="lazy" decoding="async"><figcaption>Version 2 · Revised design</figcaption></figure>
         </a>
         <div class="project-copy">
           <p class="project-type">UI/UX · Early front-end development</p>

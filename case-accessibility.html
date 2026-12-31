@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 
@@ -8,14 +7,14 @@
 
   <title>Designing for Digital Accessibility | Ferrllyn Anne Alipot</title>
 
-  <meta name="description" content="My approach to creating more accessible, inclusive, and user-friendly digital experiences through web design and development.">
+  <meta name="description" content="Accessibility-informed website and content improvements using semantic headings, alternative text, descriptive links and responsive layouts. Includes a portfolio code audit example.">
 
   <meta name="theme-color" content="#f7f8f5">
 
   <link rel="stylesheet" href="style.css">
-</head>
+<link rel="canonical" href="https://lalipot.github.io/case-accessibility.html"><link rel="icon" type="image/svg+xml" href="favicon.svg"><meta property="og:type" content="website"><meta property="og:title" content="Designing for Digital Accessibility | Ferrllyn Anne Alipot"><meta property="og:description" content="Accessibility-informed website and content improvements using semantic headings, alternative text, descriptive links and responsive layouts. Includes a portfolio code audit example."><meta property="og:url" content="https://lalipot.github.io/case-accessibility.html"><meta property="og:image" content="https://lalipot.github.io/Aloha-Stadium-03-Contact-Page.jpg"><meta property="og:image:alt" content="Published Aloha Stadium contact page, showing the public-information website context of accessibility improvements."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Designing for Digital Accessibility | Ferrllyn Anne Alipot"><meta name="twitter:description" content="Accessibility-informed website and content improvements using semantic headings, alternative text, descriptive links and responsive layouts. Includes a portfolio code audit example."><meta name="twitter:image" content="https://lalipot.github.io/Aloha-Stadium-03-Contact-Page.jpg"><meta name="twitter:image:alt" content="Published Aloha Stadium contact page, showing the public-information website context of accessibility improvements."><meta property="og:image:width" content="1348"><meta property="og:image:height" content="926"></head>
 
-<body class="case-page">
+<body class="case-page" id="top">
 
   <a class="skip" href="#main">Skip to content</a>
 
@@ -25,33 +24,32 @@
     <div class="container nav">
 
       <a class="brand" href="index.html#top" aria-label="Ferrllyn Anne Alipot, home">
-        <span class="mark">fa<span>.</span></span>
+        <span class="mark" aria-hidden="true">fa<span>.</span></span>
         <span class="brand-name">Ferrllyn Anne<br>Alipot</span>
       </a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        Menu
-      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
 
       <nav id="nav-links" aria-label="Main navigation">
-        <a href="index.html#work">Case studies</a>
-        <a href="index.html#archive">Archive</a>
-        <a href="index.html#approach">Approach</a>
-        <a href="index.html#about">About</a>
-        <a class="nav-contact" href="index.html#connect">Connect</a>
-      </nav>
+<a href="index.html#work">Case studies</a>
+<a href="index.html#experience">Experience</a>
+<a href="index.html#archive">Archive</a>
+<a href="index.html#approach">Approach</a>
+<a href="index.html#about">About</a>
+<a href="index.html#connect" class="nav-contact">Connect</a>
+</nav>
 
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
 
     <!-- PROJECT HERO -->
 
     <section class="case-hero container">
 
       <a class="backlink" href="index.html#work">
-        &larr; All case studies
+        ← All case studies
       </a>
 
       <div class="case-title">
@@ -71,32 +69,7 @@
 
       <div class="case-hero-grid">
 
-        <div class="project-visual access-cover">
-
-          <div class="cover-label">
-            <span>INCLUSIVE DIGITAL DESIGN</span>
-            <span>WEB</span>
-          </div>
-
-          <div class="access-art">
-
-            <div class="access-letter">Aa<span>.</span></div>
-
-            <div class="access-samples" aria-hidden="true">
-              <div>Readable text</div>
-              <div>Clear structure</div>
-              <div>Meaningful labels</div>
-            </div>
-
-          </div>
-
-          <div class="cover-bottom">
-            Accessibility as part of the design process
-          </div>
-
-        </div>
-
-        <dl class="case-facts">
+        <a class="project-visual project-screenshot" href="Aloha-Stadium-03-Contact-Page.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full-size project image (opens in a new tab)"><img src="assets/portfolio/Aloha-Stadium-03-Contact-Page.webp" alt="Published Aloha Stadium contact page, showing the public-information website context of accessibility improvements." fetchpriority="high" decoding="async" width="1348" height="926" loading="eager"></a><dl class="case-facts">
 
           <div>
             <dt>Project</dt>
@@ -127,12 +100,9 @@
 
       </div>
 
-      <p class="visual-note">
-        Conceptual portfolio cover created with AI assistance;
-        not official project artwork.
-      </p>
+      <p class="visual-note">Published Aloha Stadium contact page, shown as project context rather than evidence of formal accessibility conformance.</p>
 
-    </section>
+    <section class="case-summary" aria-label="Project outcomes and deliverables"><div><h2>Project outcome</h2><p>Supported page-level accessibility and content improvements for a public-facing website. The examples demonstrate accessibility practices; they are not a claim of formal WCAG or ADA compliance.</p><a class="text-link" href="#portfolio-verification">See the portfolio verification example <span aria-hidden="true">→</span></a></div><div><h3>Selected deliverables</h3><ul><li>Descriptive image alternative text and link labels</li><li>Readable layouts and logical content structure</li><li>Responsive layout and reusable page-level design improvements</li></ul></div></section></section>
 
     <!-- CASE STUDY NAVIGATION -->
 
@@ -145,7 +115,7 @@
         <a href="#overview">Overview &amp; role</a>
         <a href="#process">My approach</a>
         <a href="#decisions">Design decisions</a>
-        <a href="#outcome">Outcome &amp; reflection</a>
+        <a href="#portfolio-verification">Portfolio verification example</a><a href="#outcome">Outcome &amp; reflection</a>
 
       </aside>
 
@@ -198,7 +168,7 @@
             the website development and content management process.
           </p>
 
-          <a class="text-link" href="#main">Back to top &uarr;</a>
+          <a class="text-link" href="#main">Back to top ↑</a>
 
         </section>
 
@@ -254,7 +224,7 @@
 
           </div>
 
-          <a class="text-link" href="#main">Back to top &uarr;</a>
+          <a class="text-link" href="#main">Back to top ↑</a>
 
         </section>
 
@@ -377,13 +347,26 @@
 
           </figure>
 
-          <a class="text-link" href="#main">Back to top &uarr;</a>
+          <a class="text-link" href="#main">Back to top ↑</a>
 
         </section>
 
         <!-- OUTCOME AND REFLECTION -->
 
-        <section id="outcome" class="case-section">
+        <section id="portfolio-verification" class="case-section">
+            <p class="eyebrow">A documented example</p><h2>Putting accessibility principles into practice</h2>
+            <p>My own portfolio provides a reproducible example of accessibility-informed improvement. These are changes to this portfolio, not a formal audit of the Hawaiʻi Stadium Authority website.</p>
+            <div class="verification-table-wrap"><table class="verification-table">
+            <thead><tr><th scope="col">Area</th><th scope="col">Earlier version</th><th scope="col">Current improvement</th></tr></thead>
+            <tbody>
+            <tr><td>Keyboard navigation</td><td>Several case studies used a skip link with a non-focusable main landmark.</td><td>Every page has a skip link and a keyboard-focusable main landmark.</td></tr>
+            <tr><td>Navigation when JavaScript fails</td><td>Most case studies had no mobile menu fallback.</td><td>Navigation links are visible without JavaScript; the enhanced menu uses an expanded state and Escape behavior.</td></tr>
+            <tr><td>Image loading</td><td>Some template images did not specify dimensions and many images were large.</td><td>Display copies are compressed, dimensions are specified, and below-the-fold images use lazy loading. Full-size sources are retained.</td></tr>
+            <tr><td>Image and page structure</td><td>Project galleries and separate case studies.</td><td>Descriptive alternative text, one primary heading on each page, unique IDs and consistent navigation.</td></tr>
+            </tbody></table></div>
+            <div class="verified-example"><h3>Source-code verification</h3><p>Checked nine HTML pages for one primary heading, unique element IDs, valid internal navigation targets, descriptive image alternatives, matching image dimensions, and consistent page metadata. These structural checks are separate from automated or manual WCAG conformance testing.</p></div>
+            <p>Further testing should include keyboard-only navigation, screen readers, zoom and text reflow, color contrast, mobile touch targets, and automated accessibility checks. Accessibility is an ongoing process, not a certification.</p>
+            </section><section id="outcome" class="case-section">
 
           <p class="eyebrow">Outcome &amp; reflection</p>
 
@@ -454,10 +437,7 @@
 
           <div class="case-actions">
 
-            <a class="button primary"
-               href="https://alohastadium.hawaii.gov/"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a class="button primary" href="https://alohastadium.hawaii.gov/" target="_blank" rel="noopener noreferrer">
 
               View the public website
 
@@ -465,7 +445,7 @@
 
           </div>
 
-          <a class="text-link" href="#main">Back to top &uarr;</a>
+          <a class="text-link" href="#main">Back to top ↑</a>
 
         </section>
 
@@ -505,7 +485,7 @@
 
       <a class="brand" href="index.html#top">
 
-        <span class="mark">fa<span>.</span></span>
+        <span class="mark" aria-hidden="true">fa<span>.</span></span>
 
         <span>Ferrllyn Anne Alipot</span>
 
@@ -514,12 +494,12 @@
       <span>Designed with purpose · Oʻahu, Hawaiʻi</span>
 
       <a class="text-link" href="#main">
-        Back to top &uarr;
+        Back to top ↑
       </a>
 
     </div>
 
-    <div class="footer-rights">
+    <nav class="footer-actions" aria-label="Portfolio actions"><a href="index.html#work">All case studies</a><a href="index.html#connect">Connect</a><a href="Ferrllyn-Alipot-Resume-Expanded%20%281%29.pdf" download="Ferrllyn-Anne-Alipot-Resume.pdf">Download résumé (PDF)</a></nav><div class="footer-rights">
 
       <p>
         <strong>© 2026 Ferrllyn Anne Alipot.</strong>
